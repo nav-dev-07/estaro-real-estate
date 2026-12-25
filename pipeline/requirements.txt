@@ -1,0 +1,15 @@
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+matplotlib>=3.7
+scipy>=1.11
+
+# Advisor backend
+fastapi>=0.111
+uvicorn[standard]>=0.29
+openai>=1.30
+pydantic>=2.7
+python-dotenv>=1.0
+
+# Tests
+pytest>=8

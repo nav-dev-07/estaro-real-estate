@@ -1,6 +1,6 @@
 """Write src/data/areas.json (forecast and trend per area segment) and src/data/listings.json.
 
-    python scripts/export_areas.py --repo <path to the data branch checkout>
+    python scripts/export_areas.py --repo pipeline
 
 Listings are synthetic: real area names and each segment's real price per m2 (last quarter, flats and villas),
 with sizes and a +/-10% spread drawn from a fixed seed. They stand in for a listings feed the hackathon data lacks.

@@ -6,3 +6,6 @@
 node_modules
 *.log
 *.tsbuildinfo
+
+# Python data pipeline: the site only needs the JSON in src/data
+pipeline

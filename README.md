@@ -1,4 +1,18 @@
-# Estaro web app
+# Estaro AI
+
+A Dubai property assistant for buyers and investors, with the data pipeline behind it.
+
+Built by the team behind [Hackathon-2026-UOWD](https://github.com/itsarshianajafi/Hackathon-2026-UOWD)
+for the UOWD Hackathon 2026. The full commit history and contributors are in that repository.
+
+| Path | What it is |
+|---|---|
+| `src/`, `public/`, `tests/` | Website (Next.js): landing page at `/`, investor and buyer dashboards at `/dashboard`, and the agent that searches listings, matches buyers and books viewings |
+| `scripts/` | Exports pipeline results to the website, and the bookings table SQL |
+| `pipeline/` | Python data pipeline: data preparation, trends, forecasts and the advisor. See its [README](pipeline/README.md) |
+| `docs/` | [Vercel deployment guide](docs/deployment-vercel.md) |
+
+## Website
 
 Use **Node.js 24.x**.
 
@@ -24,6 +38,14 @@ npm run build
 npm start
 ```
 
-The site opens publicly without a username or password.
-Use Root Directory **`web`** when importing this repository into Vercel.
-Follow the [deployment guide](../docs/deployment-vercel.md) before deploying.
+The site opens publicly without a username or password. Follow the
+[deployment guide](docs/deployment-vercel.md) before deploying.
+
+## Refreshing the website's data
+
+After the pipeline's snapshot changes, export it again from the repository root:
+
+```sh
+python scripts/export_kpi.py --repo pipeline
+python scripts/export_areas.py --repo pipeline
+```

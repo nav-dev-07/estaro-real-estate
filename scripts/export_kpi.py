@@ -1,6 +1,6 @@
-"""Write src/data/kpi.json from the team's market snapshot (Hackathon-2026-UOWD, branch `data`).
+"""Write src/data/kpi.json from the team's market snapshot (pipeline/).
 
-    python scripts/export_kpi.py --repo <path to the data branch checkout>
+    python scripts/export_kpi.py --repo pipeline
 
 Every figure comes from src.market_data.load_bundle, which checks the snapshot's hashes first.
 Forecasts cover units and villas in segments with an `ok` forecast; a segment is one area, off-plan or ready.
